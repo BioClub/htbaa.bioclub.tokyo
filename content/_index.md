@@ -37,7 +37,7 @@ It's a great place to get started, it's recommended for students who want to tak
 | **HTBAA 2026 Recitation 11** | Thursday, December 3rd, 17:00 ET  |
 | **BioClub Class 11 Review**  | Friday, December 4th, 16:00 JST   |
 | **BioClub Homework Review**  | Monday, December 7th, 16:00 JST   |
-| **HTBAA 2026 Final Presentation (MIT)** | Tuesday, December 8st 14:30 ET    |
+| **HTBAA 2026 Final Presentation (MIT)** | Tuesday, December 8th 14:30 ET    |
 | **HTBAA 2026 Final Presentation (Committed Listeners)** | Wednesday, December 9th TBD ET    |
 | **HTBAA 2026 Final Presentation (MIT)** | Thursday, December 10th, 17:00 ET  |
 
