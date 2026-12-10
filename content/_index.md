@@ -64,8 +64,7 @@ All the information, including homework assignments, recordsings, and slides wil
 | Week 9     | [Class 9](https://mit.zoom.us/rec/share/E-cSlVJFgQekb2qSaWcKqcvF2j_jjnwnRWNEdhhchj2Zgmu6CLYIVKFFf5dcnCBq.YpqVnXwWWbNosJXD) | [Recitation 9](https://mit.zoom.us/rec/share/TXpSPwEpyZn8ujpqPfAM14phBDHVe4fEFrzKQMfkKImA8nZYd1gz0GKV3NUvgYuF.B35tLSvyJGyDttMp)                          | [Class Review 9](https://vimeo.com/1248608035)   | [Homework Review 9](https://vimeo.com/1249249057)   |
 | Week 10    | [Class 10](https://mit.zoom.us/rec/share/0cHHmHKKpHo7UpKFpbRLQpxdwbunvQP9vsdzGTUXBcIAeAMUUsIWozdpY8w-djzs.J0BkUxuzK6LTHfzF)| *No Recitation*                                                                                                                                          | [Class Review 10](https://vimeo.com/1250543564)  | [Homework Review 10](https://vimeo.com/1251216025)  |
 | Week 11    | [Class 11](https://mit.zoom.us/rec/share/Kc4wmayEh_x9UuVekIytjMDv6twVWBKmYLz3SfYtHA3lRUJUw0sl84H9Nhxq4fvG.irZEy7uOWubXdpYY)| [Recitation 11](https://mit.zoom.us/rec/share/Kb6N3cd50HOI7gExG3wVZtw5X2pvi1JhtSSuNENp2sHAfNfyX_9lYr-VenVldcoe.JBc7UwnPhRt-O2JE)                         | [Class Review 11](https://vimeo.com/1252629168?) | [Homework Review 11](https://vimeo.com/1253199242)  |
-| Week 12    | **[Presentations (MIT) 1](https://mit.zoom.us/rec/share/ADgZIKpaEC3gk7jjT2Tys0PhMqmYkOsI4vGOXxypO9UM_7GhLITvV0v_Csa3SKw.oOMXMyYZolB7hoVF
-), 2** | **[Presentations (CL)](https://mit.zoom.us/rec/share/TSF49sOczZsj7_8lZBAArAkoR8PayiHN6n9p88gPCgaePv-AQSXWXdJw6reiO866.AXX8da41yNUrsYdI)** |       |       |
+| Week 12    | **[Presentations (MIT) 1](https://mit.zoom.us/rec/share/ADgZIKpaEC3gk7jjT2Tys0PhMqmYkOsI4vGOXxypO9UM_7GhLITvV0v_Csa3SKw.oOMXMyYZolB7hoVF), 2** | **[Presentations (CL)](https://mit.zoom.us/rec/share/TSF49sOczZsj7_8lZBAArAkoR8PayiHN6n9p88gPCgaePv-AQSXWXdJw6reiO866.AXX8da41yNUrsYdI)** |       |       |
 
 
 
