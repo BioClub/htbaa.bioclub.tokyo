@@ -34,13 +34,11 @@ It's a great place to get started, it's recommended for students who want to tak
 
 |                              |                                   |
 | :--------------------------- | :-------------------------------- |
-| **BioClub Homework Review**  | Monday, December 7th, 16:00 JST   |
 | **HTBAA 2026 Final Presentation (MIT)** | Tuesday, December 8th 14:30 ET    |
 | **HTBAA 2026 Final Presentation (Committed Listeners)** | Wednesday, December 9th 9:00 - 17:00 ET    |
 | **HTBAA 2026 Final Presentation (MIT)** | Thursday, December 10th, 17:00 ET  |
 
-
- - _Classes & Recitations are held on the HTBAA 26 Zoom, BioClub Reviews on the [BioClub Zoom](https://zoom.bioclub.tokyo)_.
+- _Classes & Recitations are held on the HTBAA 26 Zoom, BioClub Reviews on the [BioClub Zoom](https://zoom.bioclub.tokyo)_.
 - _Make sure to calculate your timezone correctly._
 
 
@@ -65,8 +63,10 @@ All the information, including homework assignments, recordsings, and slides wil
 | Week 8     | [Class 8](https://mit.zoom.us/rec/share/ktOu9KKL4Nz6qhlfn3JHkhIpkUXyF8uMvNE_UCD-1wiofDcBrWpstOQSi-6KwVgR.S_CdWOhmxxqD4Tz2) | [Recitation 8](https://mit.zoom.us/rec/share/Cwz2J209tVtOhae9eLamijFtMO9wN-jsojq55IrV9i1oa1-c2KBi6iUBE584BezU.-U4ktSAlFFyspyjc)                          | [Class Review 8](https://vimeo.com/1246529244)   | [Homework Review 8](https://vimeo.com/1247180990)   |
 | Week 9     | [Class 9](https://mit.zoom.us/rec/share/E-cSlVJFgQekb2qSaWcKqcvF2j_jjnwnRWNEdhhchj2Zgmu6CLYIVKFFf5dcnCBq.YpqVnXwWWbNosJXD) | [Recitation 9](https://mit.zoom.us/rec/share/TXpSPwEpyZn8ujpqPfAM14phBDHVe4fEFrzKQMfkKImA8nZYd1gz0GKV3NUvgYuF.B35tLSvyJGyDttMp)                          | [Class Review 9](https://vimeo.com/1248608035)   | [Homework Review 9](https://vimeo.com/1249249057)   |
 | Week 10    | [Class 10](https://mit.zoom.us/rec/share/0cHHmHKKpHo7UpKFpbRLQpxdwbunvQP9vsdzGTUXBcIAeAMUUsIWozdpY8w-djzs.J0BkUxuzK6LTHfzF)| *No Recitation*                                                                                                                                          | [Class Review 10](https://vimeo.com/1250543564)  | [Homework Review 10](https://vimeo.com/1251216025)  |
-| Week 11    | [Class 11](https://mit.zoom.us/rec/share/Kc4wmayEh_x9UuVekIytjMDv6twVWBKmYLz3SfYtHA3lRUJUw0sl84H9Nhxq4fvG.irZEy7uOWubXdpYY)| [Recitation 11](https://mit.zoom.us/rec/share/Kb6N3cd50HOI7gExG3wVZtw5X2pvi1JhtSSuNENp2sHAfNfyX_9lYr-VenVldcoe.JBc7UwnPhRt-O2JE)                         | [Class Review 11](https://vimeo.com/1252629168?) | Homework Review 11 |
-| Week 12    | **Presentations (MIT) 1, 2** | **Presentations (CL)** |       |       |
+| Week 11    | [Class 11](https://mit.zoom.us/rec/share/Kc4wmayEh_x9UuVekIytjMDv6twVWBKmYLz3SfYtHA3lRUJUw0sl84H9Nhxq4fvG.irZEy7uOWubXdpYY)| [Recitation 11](https://mit.zoom.us/rec/share/Kb6N3cd50HOI7gExG3wVZtw5X2pvi1JhtSSuNENp2sHAfNfyX_9lYr-VenVldcoe.JBc7UwnPhRt-O2JE)                         | [Class Review 11](https://vimeo.com/1252629168?) | [Homework Review 11](https://vimeo.com/1253199242)  |
+| Week 12    | **[Presentations (MIT) 1](https://mit.zoom.us/rec/share/ADgZIKpaEC3gk7jjT2Tys0PhMqmYkOsI4vGOXxypO9UM_7GhLITvV0v_Csa3SKw.oOMXMyYZolB7hoVF
+), 2** | **[Presentations (CL)](https://mit.zoom.us/rec/share/TSF49sOczZsj7_8lZBAArAkoR8PayiHN6n9p88gPCgaePv-AQSXWXdJw6reiO866.AXX8da41yNUrsYdI)** |       |       |
+
 
 
 <small>
