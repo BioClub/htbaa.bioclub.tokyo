@@ -22,7 +22,7 @@
               {{- range $i, $e := . }}
               {{- if eq $i 0 1 2 3 18 -}}{{- continue -}}{{- end -}}
               {{- $highlight := "" -}}
-                {{- if eq $i 20 -}}
+                {{- if eq $i 19 -}}
                   {{- $highlight = "bold" -}}
                   {{- if ge $e 33 -}}{{- $highlight = "bold yellow" -}}{{- end -}}
                   {{- if ge $e 50 -}}{{- $highlight = "bold green" -}}{{- end -}}
@@ -31,7 +31,7 @@
                 {{- end -}}
                 {{- if eq $e "TRUE" -}}{{- $highlight = "green" -}}{{ end }}
               <td class="{{- $highlight -}}">
-              {{- if gt $e 0 -}}{{ math.Ceil $e }}{{- if eq $i 20 -}}%{{- end -}}{{- end -}}
+              {{- if gt $e 0 -}}{{ math.Ceil $e }}{{- if eq $i 19 -}}%{{- end -}}{{- end -}}
               {{- if lt $e 0 -}}<strong><em>{{- math.Abs $e -}}</em></strong>{{- end -}}
               {{- if eq $e "TRUE" -}}✔︎{{ end }}
               </td>
